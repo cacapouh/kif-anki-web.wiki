@@ -1,3 +1,12 @@
+## 早石田対策　
+
+* [そら氏のYoutube動画](https://youtu.be/a88D0-WlUKE?si=mDZIqwPXTWv57I6K)
+  * https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJw9kDtuxDAMRK8ytVxJlCy7dZMmCBa5ASVZnyLZRbzI%252BTNKgDSEPuSb4Tzu13iO%252Byeup349H%252FcLH%252Ffv80JssUKyFLjmKrbkE8JYO4KuCTJ8x5piwt72ij3vBb75Cp8kwXffIEVOuOpOSCJl6y4tEHUJcWwdXtm49tgR05b4HRuiEmibrXBJMmy1JGRXcJhAMyVMkdDhCqmus9wMefa0BXIKWxrLYVxGqC4vxPB4GK%252F0wEav%252F4%252FunMfD2DQVOmwm45cWCgUJJ3JKs1sXvBv2%252BCFj%252FtQFL0ba33Kcod1zpSG1Oq%252BE6cR2N7jwcJwp3IYI2siMca%252F7ib2wvBpmeTOizHKlTGTFm2FcPgUlUXSanIEXz%252FiCclx01R%252BfqnNK
+
+* [Sugar氏による対策](https://youtu.be/Noi_gIQHX4k?si=k56UGM33YTOV0LsZ)
+  * https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJwtkL1OBDEMhF9l6r1qY8fZbWloEELwBPnPFrAn7sTzMzloRpnYHn%252FJ9bwd9%252BP8wu0ev%252B%252FX84bP86fe4LprkCwFoQeeilS45iq2JAn%252BsAGNmmAjDEhi3zZcukCiS5BDB3y0hHBsA5ZCwt73hj3vBXr4gZC2BO3aECKrOrTDRcmMCR1Py1oofi72BdJlwnC7NHK8LbQ671yVfoE7pGMt9K8LQXQSSnnQJNJ8LMz2hWG%252Bz8T2SNTKBVbwvmhklVbjGhk2p18W44bKxjW6CM1aYI3dlm2CrY0twrnmK4dtMrkClyk8ZYIQlpYM%252F4wPqP73SiZ2%252FoEbFKvK8tqMu0OyyB%252BkPC8hwiJlS2Fay79icXCu
+
+
 # 【棋譜集】
 
 ### 船江恒平 六段 vs. 西川和宏 六段 ヒューリック杯第95期棋聖戦 一次予選
