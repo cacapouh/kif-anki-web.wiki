@@ -6,9 +6,7 @@
 * [Sugar氏による対策](https://youtu.be/Noi_gIQHX4k?si=k56UGM33YTOV0LsZ)
   * https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJwtkL1OBDEMhF9l6r1qY8fZbWloEELwBPnPFrAn7sTzMzloRpnYHn%252FJ9bwd9%252BP8wu0ev%252B%252FX84bP86fe4LprkCwFoQeeilS45iq2JAn%252BsAGNmmAjDEhi3zZcukCiS5BDB3y0hHBsA5ZCwt73hj3vBXr4gZC2BO3aECKrOrTDRcmMCR1Py1oofi72BdJlwnC7NHK8LbQ671yVfoE7pGMt9K8LQXQSSnnQJNJ8LMz2hWG%252Bz8T2SNTKBVbwvmhklVbjGhk2p18W44bKxjW6CM1aYI3dlm2CrY0twrnmK4dtMrkClyk8ZYIQlpYM%252F4wPqP73SiZ2%252FoEbFKvK8tqMu0OyyB%252BkPC8hwiJlS2Fay79icXCu
 
-
-# 【棋譜集】
-
+## へなちょこ急戦
 ### 船江恒平 六段 vs. 西川和宏 六段 ヒューリック杯第95期棋聖戦 一次予選
 
 https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJxNUEtuxSAMvMqs09XDBpJb5ArhZ1i0eWqinr%252FDayt1Ywk8Xz%252FPa9zj%252FMB1H5%252F387zwfn7VC85cg2QpiBYbNGuBDO1YkyS45ipckgw%252FQoccmhB67PBHSPDmG0KKCWJC7uET1LTBZ1%252FghhgkOf4N3xHTmrD2aIgHGbGvHZp8RhzU2%252FJWsNk2uaEgWGjTl9ymlSr01cpomjhcdRyZY18oL0UYsrOHKzNue8xGc9G40EKcdjX44isejfn2RTOVZXpQz%252Fdgk5sRWqgIhcM3gmk0wf%252Fc6sRNZfeXz156PEQ0Xmhf5DffTyqKvkGqTIzMInIw4OvpjKdcecBZeF9YONRYsLZQvgEHTHNd
@@ -16,9 +14,11 @@ https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJxN
 Suger氏によるYoutube解説: https://www.youtube.com/watch?v=SZ4h7TFelyA  
 棋譜データ元: https://shogidb2.com/games/7e23a1626773f114bd968f512a86b612478b4ab4
 
+<!--
 ### 藤井聡太 七段 vs. 羽生善治 九段 第３回AbemaTVトーナメント大将戦
 
 https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJxFUjmuWzEMvMrUz5W1UHTrJl1gICfQ%252FlQk%252FoiNnD9DxUCaASFKs5D6er7Wez1%252F4fXOv99fzxd%252BPv%252F0F9x0A1q1Ic00ELIvkJVOaNMOPdOEr57dJSdcSfMC2YfZFfgVTqQsrKYfkCoNYQZWRSrCGSZSTQ23eRu41VtDNJqYQ4FbfkJz4j1judZrw3VeB0V8hTvdghbNkCnkM40wo2nEBjdcRyixmJeF2KiWlpK5kDmM8Om6JezaizhksisZcbPkZDEjNXLMjE5XvvJtXNQN5uB%252BMIc3vp035u0lnv%252BYo2WLJVpKnlGDZyN2eiGEXVk3drJsB647QiX44Tt8IzwOTtZXZ07ZeByOyRsXIk06ZBC066A%252Fwv3gIHTQiwy%252FLsZQL3CZXj88jC2dKxBz82nvYQ7Hkn0zwP0%252BDtKpcbKilWnzaoTvJuGXmCIhmPm9z%252B2ClwvnRbgfHBqnbpa12p6YlCu6IBUxfibXofwr6dRp34ulWskQCz8O%252Fq%252F%252FJr6ZiR1Me9rS51%252FXeLZ5
 
 藤森プロによるYoutube解説: https://www.youtube.com/watch?v=wBWNszHfRcY  
 棋譜データ元: https://shogidb2.com/games/904cafc2f3821e689949e0c3b296be70f859928b#ln1gk2nl%2F1r1s2gs1%2Fp1pppp1pp%2F6p2%2F1p7%2F2P4P1%2FPPSPPPP1P%2F2G2S1R1%2FLN2KG1NL%20b%201B1b%2015
+-->
