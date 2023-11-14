@@ -1,5 +1,7 @@
 ## 早石田対策　
 
+* [村中プロのYoutube動画](https://youtu.be/AM6ujDlT0W8?si=CFq3D0m5IVlv07j0)
+  * https://master--stately-puppy-af6267.netlify.app/index.html?flip=true&data=eJwlULtuxDAM%252BxXOueks23LWW7oVBe4L%252FLaHNkVz6PeXThdBgkiK4vdxztc8vnC%252B4s%252Fr%252BzjxefzWE9q1QbIUaNOKkEOBGToQSqhw0w5o9Al2yICLNkGrFvio7IrmG3zSDB2UMSmMG3SGAYmS4Cd1JElGGNqh2ZPYfcPHxlPa9gabiNPuB%252BzSDpO4Pe%252FENV%252Fhi6vYm2kIib788B33fC94bC4iRB4OPXBbwxKl4VBozrSwlF2iYaFDwwrXXYOrtix0%252BUdrX6VcI3maOT639c710%252FWeZFshK4fn5jpzcBNShLxMClOKC0hIFQbZZRmRDhlm4H0zBW8b%252FT82P%252BEa3%252FHT9hsxFHxszNROmQs9eWqaCdtZDGey7SK6S5bBurbgbbVmsl13%252FgDTXH3E
 * [そら氏のYoutube動画](https://youtu.be/a88D0-WlUKE?si=mDZIqwPXTWv57I6K)
   * https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJw9kDtuxDAMRK8ytVxJlCy7dZMmCBa5ASVZnyLZRbzI%252BTNKgDSEPuSb4Tzu13iO%252Byeup349H%252FcLH%252Ffv80JssUKyFLjmKrbkE8JYO4KuCTJ8x5piwt72ij3vBb75Cp8kwXffIEVOuOpOSCJl6y4tEHUJcWwdXtm49tgR05b4HRuiEmibrXBJMmy1JGRXcJhAMyVMkdDhCqmus9wMefa0BXIKWxrLYVxGqC4vxPB4GK%252F0wEav%252F4%252FunMfD2DQVOmwm45cWCgUJJ3JKs1sXvBv2%252BCFj%252FtQFL0ba33Kcod1zpSG1Oq%252BE6cR2N7jwcJwp3IYI2siMca%252F7ib2wvBpmeTOizHKlTGTFm2FcPgUlUXSanIEXz%252FiCclx01R%252BfqnNK
 
