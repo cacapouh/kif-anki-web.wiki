@@ -1,3 +1,9 @@
+## 極限早繰り銀
+
+[藤森プロのYoutube動画](https://youtu.be/vXo0RfF5_9o?si=Q3wR2PpY-pHGuVNF)
+
+https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJwVjruywjAQQ39FtVOx61dNQ8fcgS%252FwOykgzE2G70duzuzKsrSf%252FdjObX%252FjONP%252F%252BdkPvPZvOyBDOrRohXRpkKwFYQRqSTN0sytiiRU6tCPW2GBXHYgtch0TmfBboK%252FzmzShuWpDXLUs0BkoVebYGCGFu3YdC2SVtOBpWGFnjw7CzelqLg1%252Fhj2XRvvT8BSXfIYkmxA6T74bV%252BFzyLDJU8vEzbgMnwiGJripXU0seBj65usPU0FGvg%253D%253D
+
 ## 4手角
 
 [藤森プロのYoutube動画](https://www.youtube.com/watch?v=HvS7TBygdsQ)
