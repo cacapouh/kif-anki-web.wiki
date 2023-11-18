@@ -1,15 +1,4 @@
 <!--
-## 極限早繰り銀
-
-[藤森プロのYoutube動画](https://youtu.be/vXo0RfF5_9o?si=Q3wR2PpY-pHGuVNF)
-
-https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJwVjruywjAQQ39FtVOx61dNQ8fcgS%252FwOykgzE2G70duzuzKsrSf%252FdjObX%252FjONP%252F%252BdkPvPZvOyBDOrRohXRpkKwFYQRqSTN0sytiiRU6tCPW2GBXHYgtch0TmfBboK%252FzmzShuWpDXLUs0BkoVebYGCGFu3YdC2SVtOBpWGFnjw7CzelqLg1%252Fhj2XRvvT8BSXfIYkmxA6T74bV%252BFzyLDJU8vEzbgMnwiGJripXU0seBj65usPU0FGvg%253D%253D
-
-## 4手角
-
-[藤森プロのYoutube動画](https://www.youtube.com/watch?v=HvS7TBygdsQ)
-
-https://master--stately-puppy-af6267.netlify.app/index.html?flip=true&data=eJwtkTly6zAQRK%252FSMRkRywBInfxMpbJOgIVYAn%252B5LJXP7x7ZSReJpaf74fP%252BWM91%252F4%252FHM389P%252B8PfNy%252FzwfMMB2xxoYwQofLtiAsmbDVNsgMAyFLgawwIdkX2OUmfHYZfvgOm12BW37CFVthujkRWzwhQzpCDQ1%252ByYJU4deUASlSYYftMMVmxBnWn8u0gy4%252B%252FybwmanMtHSurmkCdfFMuuLUpBnHODpSTQ1pJPbIgc7dnrCNIpNy3djDnvSLhT1ec31zFW44TW8KzOJcacIbnRKqiqZPLZ1IPWkj%252Fr4a3TY%252Ffs%252F5IXOHnbR%252Bey1qOU%252FXnYccm3TaXjeWlRI55TSsUynXzRBUoVy24%252BTaUegQiKLErKDKDl8IREooWopACuWoBzGcnqMVA%252BNkHmz8D5kHj0azd%252FW5bE6viNrqI%252BgrSvdjpyPp2sF0rxe8bWQaZxpIOSkrQrxsxE4hsKZMJ8UpNadvdNMNwp66sXYkKv5x8Qd7YKJV
 
 ## 早石田対策　
 
