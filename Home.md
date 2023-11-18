@@ -1,3 +1,4 @@
+<!--
 ## 極限早繰り銀
 
 [藤森プロのYoutube動画](https://youtu.be/vXo0RfF5_9o?si=Q3wR2PpY-pHGuVNF)
@@ -35,4 +36,5 @@ https://master--stately-puppy-af6267.netlify.app/index.html?flip=false&data=eJxF
 
 藤森プロによるYoutube解説: https://www.youtube.com/watch?v=wBWNszHfRcY  
 棋譜データ元: https://shogidb2.com/games/904cafc2f3821e689949e0c3b296be70f859928b#ln1gk2nl%2F1r1s2gs1%2Fp1pppp1pp%2F6p2%2F1p7%2F2P4P1%2FPPSPPPP1P%2F2G2S1R1%2FLN2KG1NL%20b%201B1b%2015
+
 -->
